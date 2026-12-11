@@ -96,9 +96,23 @@ if (themeButton) {
   });
 }
 
-// 5. "GABY" on the home page: click to fade the photo background in or out.
-// It is NOT remembered: every time the site opens or reloads, the background is off.
-// The photo is assets/images/gaby-background.jpg (rule is at the bottom of css/style.css).
+// 5. "GABY" on the home page: click to fade the photo background in or out AND play or pause the music.
+// The music only ever starts from this button; nothing else on the site plays audio.
+// It is NOT remembered: every time the site opens or reloads, the background and music are off.
+// The photo is assets/images/log/gaby-background.jpg (rule is at the bottom of css/style.css).
+// The song is AUDIO_FILE below. The audio object lives here (outside the page widgets), so if you
+// start the music and then move to another section, it keeps playing without restarting.
+const AUDIO_FILE = "assets/audio/polyphia-neardeath.mp3";
+let gabyAudio = null;
+function getGabyAudio() {
+  if (!gabyAudio) {
+    gabyAudio = new Audio(AUDIO_FILE);
+    gabyAudio.loop = true;
+    gabyAudio.volume = 0.5;
+    gabyAudio.preload = "none";   // nothing is downloaded until GABY is pressed
+  }
+  return gabyAudio;
+}
 function initGabyButton() {
   const gabyButton = document.getElementById("gaby-btn");
   if (gabyButton && !gabyButton.dataset.bound) {
@@ -107,94 +121,17 @@ function initGabyButton() {
     gabyButton.addEventListener("click", function () {
       const on = root.classList.toggle("gaby-bg");
       gabyButton.setAttribute("aria-pressed", String(on));
+      const audio = getGabyAudio();
+      if (on) {
+        audio.play().catch(function () { /* file missing or blocked by the browser: stay silent */ });
+      } else {
+        audio.pause();
+      }
     });
   }
 }
 
-// 6. Background audio. Put your mp3 at the path below and it works. Until the file exists, the Sound button stays hidden.
-// Browsers do not allow sound before the visitor interacts, so if autoplay is blocked it starts on the first click, tap or key press.
-// The button is the stop/start control. The choice and the playing position are remembered between pages,
-// and section changes load smoothly in-place so the music never stops or stutters.
-const AUDIO_FILE = "assets/audio/polyphia-neardeath.mp3";
-const soundButton = document.getElementById("sound-btn");
-
-if (soundButton) {
-  const audio = new Audio(AUDIO_FILE);
-  audio.loop = true;
-  audio.volume = 0.5;
-  audio.preload = "auto";
-
-  let wanted = true;
-
-  try {
-    wanted = localStorage.getItem("sound") !== "off";
-  } catch (e) {}
-
-  function update() {
-    const playing = !audio.paused;
-    soundButton.textContent = "Sound: " + (playing ? "on" : "off");
-    soundButton.setAttribute("aria-pressed", String(playing));
-  }
-
-  function saveSetting(value) {
-    try {
-      localStorage.setItem("sound", value);
-    } catch (e) {}
-  }
-
-  function playMusic() {
-    if (!wanted || !audio.paused) return;
-
-    audio.play()
-      .then(update)
-      .catch(update);
-  }
-
-  // ANY interaction with the website starts music
-  function handleInteraction() {
-    playMusic();
-  }
-
-  [
-    "click",
-    "pointerdown",
-    "keydown",
-    "touchstart",
-    "scroll"
-  ].forEach(function (event) {
-    document.addEventListener(event, handleInteraction, {
-      passive: true
-    });
-  });
-
-  // Sound toggle button
-  soundButton.addEventListener("click", function (event) {
-    event.stopPropagation();
-
-    if (audio.paused) {
-      wanted = true;
-      saveSetting("on");
-      playMusic();
-    } else {
-      wanted = false;
-      saveSetting("off");
-      audio.pause();
-      update();
-    }
-  });
-
-  audio.addEventListener("play", update);
-  audio.addEventListener("pause", update);
-
-  audio.addEventListener("canplay", function () {
-    soundButton.hidden = false;
-    playMusic();
-    update();
-  }, { once: true });
-
-  soundButton.hidden = false;
-  update();
-}
+// 6. (Removed) The old Sound button and "any click starts the music" code are gone on purpose.
 
 // 7. Full-screen image viewer. Every artifact image and flowchart gets a "Full screen" button, and clicking the image does the same.
 // Esc, the Close button, or a click outside the image closes it. "Actual size" shows the image at 100% so you can scroll and read small text.
@@ -256,7 +193,7 @@ function initPageWidgets() {
 }
 initPageWidgets();
 
-// 8. Seamless section/page navigation so background audio plays continuously without stopping or restarting.
+// 8. Seamless section/page navigation so the music (started with GABY) keeps playing without stopping or restarting.
 (function initSeamlessNav() {
   if (location.protocol === "file:" || !window.fetch || !window.DOMParser) { return; }
 
