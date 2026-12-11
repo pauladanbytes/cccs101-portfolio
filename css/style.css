@@ -327,3 +327,13 @@ dialog.lightbox::backdrop{background:#000}
   cursor:default;
 }
 .lb-cap{flex:none;margin:0;padding:.5rem 1rem;text-align:center;font-size:5rem}
+.field {
+    background: transparent !important;
+    backdrop-filter: none;
+    box-shadow: none;
+}
+
+/* Remove any background from the main container */
+main {
+    background: transparent !important;
+}
