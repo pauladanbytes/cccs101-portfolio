@@ -96,7 +96,8 @@ if (themeButton) {
   });
 }
 
-// 5. "GABY" on the home page: click to fade the photo background in or out AND play or pause the music.
+// 5. "GABY" on the home page: click to fade the photo background in or out, turn text bright red,
+// enable the custom cursor set, AND play or pause the music.
 // The music only ever starts from this button; nothing else on the site plays audio.
 // It is NOT remembered: every time the site opens or reloads, the background and music are off.
 // The photo is assets/images/log/gaby-background.jpg (rule is at the bottom of css/style.css).
@@ -104,12 +105,21 @@ if (themeButton) {
 // start the music and then move to another section, it keeps playing without restarting.
 const AUDIO_FILE = "assets/audio/polyphia-neardeath.mp3";
 let gabyAudio = null;
+function setGabyLoading(loading) {
+  root.classList.toggle("gaby-loading", Boolean(loading) && root.classList.contains("gaby-bg"));
+}
 function getGabyAudio() {
   if (!gabyAudio) {
     gabyAudio = new Audio(AUDIO_FILE);
     gabyAudio.loop = true;
     gabyAudio.volume = 0.5;
     gabyAudio.preload = "none";   // nothing is downloaded until GABY is pressed
+    gabyAudio.addEventListener("loadstart", function () { setGabyLoading(true); });
+    gabyAudio.addEventListener("waiting", function () { setGabyLoading(true); });
+    gabyAudio.addEventListener("canplay", function () { setGabyLoading(false); });
+    gabyAudio.addEventListener("playing", function () { setGabyLoading(false); });
+    gabyAudio.addEventListener("pause", function () { setGabyLoading(false); });
+    gabyAudio.addEventListener("error", function () { setGabyLoading(false); });
   }
   return gabyAudio;
 }
@@ -123,8 +133,9 @@ function initGabyButton() {
       gabyButton.setAttribute("aria-pressed", String(on));
       const audio = getGabyAudio();
       if (on) {
-        audio.play().catch(function () { /* file missing or blocked by the browser: stay silent */ });
+        audio.play().catch(function () { setGabyLoading(false); /* file missing or blocked by the browser: stay silent */ });
       } else {
+        setGabyLoading(false);
         audio.pause();
       }
     });
@@ -225,6 +236,7 @@ initPageWidgets();
     }
 
     try {
+      setGabyLoading(true);
       const res = await fetch(parsed.pathname);
       if (!res.ok) { location.href = url; return; }
       const html = await res.text();
@@ -281,6 +293,8 @@ initPageWidgets();
       }
     } catch (e) {
       location.href = url;
+    } finally {
+      setGabyLoading(false);
     }
   }
 

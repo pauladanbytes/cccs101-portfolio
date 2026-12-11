@@ -42,10 +42,10 @@ nav a.active:focus-visible{outline-color:var(--paper)}
 @keyframes jit{0%,100%{transform:translate(0,0)}25%{transform:translate(3px,-2px) rotate(2deg)}75%{transform:translate(-3px,2px) rotate(-2deg)}}
 
 /* ===== HOME INTRO STRIP ===== */
-.intro{display:flex;border-bottom:var(--line)}
+.intro{display:flex;flex-wrap:wrap;border-bottom:var(--line)}
 .intro img{flex:none;width:84px;height:84px;object-fit:cover;border-right:var(--line)}
-.intro p{margin:0;padding:.5rem .9rem;flex:1;font-size:1rem;line-height:1.3;text-transform:uppercase}
-.intro .nick{display:none;flex:none;width:220px;align-items:center;justify-content:center;font:700 2.25rem var(--font-body);animation:jit .9s linear infinite}
+.intro p{margin:0;padding:.5rem .9rem;flex:1 1 0;min-width:0;font-size:1rem;line-height:1.3;text-transform:uppercase}
+.intro .nick{display:flex;flex:1 0 100%;width:auto;min-height:48px;padding:.4rem .75rem;border-top:var(--line);align-items:center;justify-content:center;font:700 1.75rem var(--font-body);animation:jit .9s linear infinite}
 
 /* ===== LAYOUT ===== */
 .layout{display:grid;grid-template-columns:minmax(0,1fr)}
@@ -119,7 +119,10 @@ input,textarea{width:100%;padding:.6rem;font:inherit;border:var(--line);border-r
 
 /* ===== BIGGER SCREENS ===== */
 @media (min-width:560px){nav ul{grid-template-columns:repeat(3,1fr)}}
-@media (min-width:760px){.intro .nick{display:flex}}
+@media (min-width:760px){
+  .intro{flex-wrap:nowrap}
+  .intro .nick{flex:none;width:220px;min-height:0;padding:0;border-top:0;font-size:2.25rem}
+}
 @media (min-width:800px){.layout-2{grid-template-columns:minmax(0,1fr) 300px}.layout-2>aside.side{margin:1.25rem 1.25rem 1.25rem 0;align-self:start}}
 @media (min-width:900px){nav ul{grid-template-columns:repeat(6,1fr)}}
 @media (min-width:1000px){
@@ -336,4 +339,71 @@ dialog.lightbox::backdrop{background:#000}
 /* Remove any background from the main container */
 main {
     background: transparent !important;
+}
+
+/* ===== GABY MODE: BRIGHT RED FONT & CUSTOM CURSORS ===== */
+html.gaby-bg,
+html.gaby-bg[data-theme="dark"],
+html.gaby-bg body,
+html.gaby-bg body[class] {
+  --accent: #ff0000;
+  --link: #ff0000;
+}
+html.gaby-bg,
+html.gaby-bg body,
+html.gaby-bg body *,
+html.gaby-bg body *::before,
+html.gaby-bg body *::after {
+  color: #ff0000 !important;
+}
+html.gaby-bg input::placeholder,
+html.gaby-bg textarea::placeholder {
+  color: #ff0000 !important;
+  opacity: 0.75;
+}
+
+html.gaby-bg,
+html.gaby-bg body,
+html.gaby-bg .lb-img {
+  cursor: url("../assets/cursors/default-state.png") 24 20, auto;
+}
+html.gaby-bg a,
+html.gaby-bg a *,
+html.gaby-bg button,
+html.gaby-bg button *,
+html.gaby-bg [role="button"],
+html.gaby-bg .btn,
+html.gaby-bg .linkbtn,
+html.gaby-bg button.nick,
+html.gaby-bg .zoomable,
+html.gaby-bg summary,
+html.gaby-bg select,
+html.gaby-bg label[for],
+html.gaby-bg input[type="submit"],
+html.gaby-bg input[type="button"],
+html.gaby-bg input[type="reset"],
+html.gaby-bg input[type="checkbox"],
+html.gaby-bg input[type="radio"] {
+  cursor: url("../assets/cursors/hover-state.png") 24 24, pointer;
+}
+html.gaby-bg input:not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="range"]):not([type="color"]),
+html.gaby-bg textarea,
+html.gaby-bg [contenteditable="true"] {
+  cursor: url("../assets/cursors/type-state.png") 24 24, text;
+}
+html.gaby-bg a:active,
+html.gaby-bg a:active *,
+html.gaby-bg button:active,
+html.gaby-bg button:active *,
+html.gaby-bg .btn:active,
+html.gaby-bg .linkbtn:active,
+html.gaby-bg .zoomable:active,
+html.gaby-bg [aria-busy="true"],
+html.gaby-bg [aria-busy="true"] * {
+  cursor: url("../assets/cursors/load-state.png") 24 20, progress;
+}
+html.gaby-bg.gaby-loading,
+html.gaby-bg.gaby-loading *,
+html.gaby-bg.gaby-loading body * {
+  cursor: url("../assets/cursors/loading-state.png") 24 21, wait !important;
 }
