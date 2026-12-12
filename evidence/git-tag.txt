@@ -1,0 +1,10 @@
+NOT YET GENERATED
+
+The uploaded repository currently has no v1.0 tag.
+After completing the project, committing all final changes, and pushing them, run:
+
+  git tag -a v1.0 -m "Final e-portfolio for presentation and defense"
+  git push origin v1.0
+  git show v1.0 --stat > ../evidence/git-tag.txt
+
+If you use a later release tag (for example v1.1), replace v1.0 in the final command.

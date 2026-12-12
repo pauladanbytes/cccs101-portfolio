@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,24 +7,69 @@
 <title>Projects | PaulAdansPortfol10</title>
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
-<script>(function(){try{if(/[?&]theme=dark(&|$)/.test(location.search)){document.documentElement.setAttribute("data-theme","dark");}localStorage.removeItem("theme");localStorage.removeItem("gaby-bg");}catch(e){}})();</script>
+<script>
+(function(){
+  try {
+    if (/[?&]theme=dark(&|$)/.test(location.search)) {
+      document.documentElement.setAttribute("data-theme","dark");
+    }
+    localStorage.removeItem("theme");
+    localStorage.removeItem("gaby-bg");
+  } catch(e){}
+})();
+</script>
 </head>
 <body class="page-projects">
 <a class="skip-link" href="#main-content">Skip to main content</a>
+
 <header>
 <p class="site-name"><a href="index.html">PAUL GABRIEL II. R ADAN</a></p>
-<nav aria-label="Main navigation"><ul><li><a href="index.html"><span aria-hidden="true">⌂</span>Home</a></li><li><a href="about.html"><span aria-hidden="true">☺</span>About</a></li><li><a href="projects.html" class="active" aria-current="page"><span aria-hidden="true">★</span>Projects</a></li><li><a href="domains.html"><span aria-hidden="true">◎</span>Domains</a></li><li><a href="reflections.html"><span aria-hidden="true">✎</span>Reflections</a></li><li><a href="contact.html"><span aria-hidden="true">☎</span>Contact</a></li></ul></nav>
-<div class="tools"><button class="btn" id="theme-btn" type="button" aria-pressed="false">Dark mode</button></div>
-<div class="ticker" aria-hidden="true"><span>this is my portfolio. there may be many like it but this one is mine. © why are you reading this go explore the site. © find the easter egg on the site. © just kidding there is no easter egg, go play team fortress 2. © do you like free stuffs? go click the square at the bottom "Free Stuffs". © this is my portfolio. there may be many like it but this one is mine. © why are you reading this go explore the site. © find the easter egg on the site. © just kidding there is no easter egg, go play team fortress 2. © do you like free stuffs? go click the square at the bottom "Free Stuffs". © </span></div>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html"><span aria-hidden="true">⌂</span>Home</a></li>
+<li><a href="about.html"><span aria-hidden="true">☺</span>About</a></li>
+<li><a href="projects.html" class="active" aria-current="page"><span aria-hidden="true">★</span>Projects</a></li>
+<li><a href="domains.html"><span aria-hidden="true">◎</span>Domains</a></li>
+<li><a href="reflections.html"><span aria-hidden="true">✎</span>Reflections</a></li>
+<li><a href="contact.html"><span aria-hidden="true">☎</span>Contact</a></li>
+</ul>
+</nav>
+<div class="tools">
+<button class="btn" id="theme-btn" type="button" aria-pressed="false">Dark mode</button>
+</div>
+<div class="ticker" aria-hidden="true">
+<span>this is my portfolio. there may be many like it but this one is mine. © why are you reading this go explore the site. © find the easter egg on the site. © just kidding there is no easter egg, go play team fortress 2. © do you like free stuffs? go click the square at the bottom "Free Stuffs". © this is my portfolio. there may be many like it but this one is mine. © why are you reading this go explore the site. © find the easter egg on the site. © just kidding there is no easter egg, go play team fortress 2. © do you like free stuffs? go click the square at the bottom "Free Stuffs". © </span>
+</div>
 </header>
+
 <div class="layout">
 <main id="main-content">
 <h1>Projects</h1>
 <p>These are some of my projects grouped into Computational Thinking, Systems and CLI, and Networking and Security.</p>
-<section id="computational-thinking" aria-labelledby="computational-thinking-h"><h2 id="computational-thinking-h">Computational Thinking</h2><div class="cards"><article class="card card-wide"><h3>Water Billing System: Flowchart</h3><p class="artifact-meta">Learning Task 2, Problem Set 1 · Flowchart · Skills: decomposition, nested selection, flowchart modeling</p><figure><div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image"><img src="assets/images/ct-water-billing-flowchart.webp" alt="Flowchart of the water billing program. It sets the base fee and environmental surcharge, reads the water consumption and whether the customer is a senior citizen, then uses three decisions (10, 20 and 35 cubic meters) to compute the volumetric charge. It adds the base fee, applies a 5 percent discount for seniors, adds the surcharge, prints the bill summary, and ends." width="1095" height="4547"></div><figcaption>Flowchart for the Municipal Smart Water Tariff Billing System.
-     <a href="assets/images/ct-water-billing-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption></figure><p>
-        <strong>What I did:</strong> I split the water billing problem into five sub-problems, then drew its flowchart with three decisions for the usage tiers
-         and one for the senior citizen discount.</p><p><strong>What I learned:</strong> This is where I first Implemented the use of flowchart and psuedocode.</p></article><article class="card card-wide"><h3>Water Billing System: Pseudocode</h3><p class="artifact-meta">Learning Task 2, Problem Set 1 · Pseudocode · Skills: selection (IF/ELSEIF), variables, trace tables</p><figure><pre tabindex="0" aria-label="Water billing pseudocode"><code>BEGIN
+
+<section id="computational-thinking" aria-labelledby="computational-thinking-h">
+<h2 id="computational-thinking-h">Computational Thinking</h2>
+<div class="cards">
+
+<article class="card card-wide">
+<h3>Water Billing System: Flowchart</h3>
+<p class="artifact-meta">Learning Task 2, Problem Set 1 · Flowchart · Skills: decomposition, nested selection, flowchart modeling</p>
+<figure>
+<div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image">
+<img src="assets/images/ct-water-billing-flowchart.webp" alt="Flowchart of the water billing program. It sets the base fee and environmental surcharge, reads the water consumption and whether the customer is a senior citizen, then uses three decisions (10, 20 and 35 cubic meters) to compute the volumetric charge. It adds the base fee, applies a 5 percent discount for seniors, adds the surcharge, prints the bill summary, and ends." width="1095" height="4547">
+</div>
+<figcaption>Flowchart for the Municipal Smart Water Tariff Billing System.
+<a href="assets/images/ct-water-billing-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I split the water billing problem into five sub-problems, then drew its flowchart with three decisions for the usage tiers and one for the senior citizen discount.</p>
+<p><strong>What I learned:</strong> This is where I first Implemented the use of flowchart and psuedocode.</p>
+</article>
+
+<article class="card card-wide">
+<h3>Water Billing System: Pseudocode</h3>
+<p class="artifact-meta">Learning Task 2, Problem Set 1 · Pseudocode · Skills: selection (IF/ELSEIF), variables, trace tables</p>
+<figure>
+<pre tabindex="0"><code>BEGIN
     SET base_fee = 120.00
     SET environmental_surcharge = 35.00
     SET volumetric_charge = 0.00
@@ -61,26 +107,56 @@
     PRINT "Senior Citizen Discount: PHP ", discount_amount
     PRINT "Environmental Surcharge: PHP ", environmental_surcharge
     PRINT "TOTAL AMOUNT DUE: PHP ", final_bill
-END</code></pre><figcaption>Pseudocode for the same billing system, checked with three trace-table test cases.
+END</code></pre>
+<figcaption>Pseudocode for the same billing system, checked with three trace-table test cases.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I wrote the pseudocode for the tiered water bill: IF/ELSEIF brackets for the usage charge, a 5% senior discount, and a PHP 35.00 environmental surcharge. I then checked it with three trace-table test cases.</p>
+<p><strong>What I learned:</strong> The formula subtracts 10, 20, or 35 to calculate only the water consumption that exceeds the previous tier. This ensures that each portion of water is charged at its correct rate. It prevents customers from being overcharged by applying a higher rate to their entire consumption.</p>
+</article>
 
-</figcaption></figure><p><strong>What I did:</strong>
-     I wrote the pseudocode for the tiered water bill: IF/ELSEIF brackets for the usage charge, a 5% senior discount, and a PHP 35.00 environmental surcharge.
-      I then checked it with three trace-table test cases.</p><p><strong>What I learned:
+<article class="card card-wide">
+<h3>Latin Honors Checker: Flowchart</h3>
+<p class="artifact-meta">Learning Task 2, Problem Set 2 · Flowchart · Skills: nested decisions, range checking, flowchart modeling</p>
+<figure>
+<div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image">
+<img src="assets/images/ct-latin-honors-flowchart.webp" alt="Flowchart of the CSPC Latin honors checker. It reads the student name, GWA, units, failing grades and violation status. A GWA above 3.00 or any failing grade gives Disqualified. Otherwise a disciplinary violation gives Regular Graduating without honors, and the GWA is checked against ranges for Summa Cum Laude, Magna Cum Laude, Cum Laude, Academic Distinction or Regular Graduating. The evaluation is printed and the program ends." width="1200" height="4283">
+</div>
+<figcaption>Flowchart for the CSPC Academic Standing and Latin Honors Eligibility Checker. <a href="assets/images/ct-latin-honors-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I modeled the Latin honors checker as a nested decision: graduation eligibility first, then disciplinary status, then the GWA ranges for each honor. I traced three test cases through it.</p>
+<p><strong>What I learned:</strong> student's academic standing is determined based on their GWA, failing grades, and disciplinary record. It uses conditional statements to classify students into different academic statuses, from disqualified to academic honors. This process makes student evaluation more organized, consistent, and easier to understand through automated decision-making.</p>
+</article>
 
-      </strong> The formula subtracts 10, 20, or 35 to calculate only the water consumption that exceeds the previous tier. This ensures that each portion of water is charged at its correct rate. It prevents customers from being overcharged by applying a higher rate to their entire consumption.
-    </p></article><article class="card card-wide"><h3>Latin Honors Checker: Flowchart</h3><p class="artifact-meta">Learning Task 2, Problem Set 2 · Flowchart ·
-         Skills: nested decisions, range checking, flowchart modeling
-        </p><figure><div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image"><img src="assets/images/ct-latin-honors-flowchart.webp" alt="Flowchart of the CSPC Latin honors checker. It reads the student name, GWA, units, failing grades and violation status.
-             A GWA above 3.00 or any failing grade gives Disqualified. Otherwise a disciplinary violation gives Regular Graduating without honors, and the GWA is checked against ranges for Summa Cum Laude, Magna Cum Laude, Cum Laude, Academic Distinction or Regular Graduating. The evaluation is printed and the program ends." width="1200" height="4283"></div><figcaption>Flowchart for the CSPC Academic Standing and Latin Honors Eligibility Checker. <a href="assets/images/ct-latin-honors-flowchart.webp" target="_blank" rel="noopener noreferrer">
-                Open the full-size image</a>.</figcaption></figure><p><strong>What I did:</strong> I modeled the Latin honors checker as a nested decision: graduation eligibility first, then disciplinary status, then the GWA ranges for each honor. I traced three test cases through it.</p><p><strong>
-                    What I learned:</strong> student's academic standing is determined based on their GWA, failing grades, and disciplinary record. It uses conditional statements to classify students into different academic statuses, from disqualified to academic honors. This process makes student evaluation more organized, consistent, and easier to understand through automated decision-making.</article><article class="card card-wide"><h3>
-                        Flood Alert System: Flowchart</h3><p class="artifact-meta">Learning Task 2, Problem Set 3 · Flowchart · Skills: loops, thresholds, running totals and counters</p>
-                        <figure><div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image"><img src="assets/images/ct-flood-alert-flowchart.webp" alt="Flowchart of the Bicol River flood alert loop. It starts with the hour counter, total, peak and critical hours at zero, 
-                            and repeats while the hour is 12 or less. Each water level is added to the total, the peak is updated if it is higher, and the level is classified as normal 
-                            (below 3.0 meters), alert (3.0 to 5.0), pre-evacuation (5.0 to 7.0, pulsed siren) or critical (7.0 or more, continuous siren, SMS broadcast and one more critical hour).
-                             After the loop it prints the peak, average and critical hours." width="1200" height="1745"></div><figcaption>Flowchart for the Bicol River Telemetered Flood Alert and Siren Escalation. <a href="assets/images/ct-flood-alert-flowchart.webp" target="_blank" rel="noopener noreferrer"
-                                >Open the full-size image</a>.</figcaption></figure><p><strong>What I did:</strong> I designed a flood alert loop that reads 12 hourly water levels, tracks the total and the peak, classifies each reading into four alert levels, and counts the critical hours. I traced six sample readings through it.</p><p><strong>What I learned:</strong> The running total keeps track of all recorded water levels throughout the 12-hour loop, while the peak variable stores the highest water level recorded. These variables allow the program to calculate the average and identify the maximum water level after the loop finishes.</span></p></article></div><div class="gif-slot"><img src="assets/images/tf2-soldier.gif" alt="" width="125" height="120"></div></section>
-<section id="systems-cli" aria-labelledby="systems-cli-h"><h2 id="systems-cli-h">Systems and CLI</h2><div class="cards"><article class="card card-wide"><h3>Video Game Collection Manager</h3><p class="artifact-meta">Self Study · Python command-line program · Skills: CSV file handling, functions, menu loops, activity logging</p><figure><img src="assets/images/sc-video-game-menu.webp" alt="Terminal window showing the Video Game Collection menu: 1 Add Game, 2 View Collection, 3 Search Game, 4 Remove Game, 5 Exit, and an Enter your choice prompt." width="1110" height="618"><figcaption>The main menu of the Video Game Collection Manager running in the terminal.</figcaption></figure><figure><pre tabindex="0" aria-label="Python code for logging and saving the game collection"><code>def log_activity(message):
+<article class="card card-wide">
+<h3>Flood Alert System: Flowchart</h3>
+<p class="artifact-meta">Learning Task 2, Problem Set 3 · Flowchart · Skills: loops, thresholds, running totals and counters</p>
+<figure>
+<div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image">
+<img src="assets/images/ct-flood-alert-flowchart.webp" alt="Flowchart of the Bicol River flood alert loop. It starts with the hour counter, total, peak and critical hours at zero, and repeats while the hour is 12 or less. Each water level is added to the total, the peak is updated if it is higher, and the level is classified as normal (below 3.0 meters), alert (3.0 to 5.0), pre-evacuation (5.0 to 7.0, pulsed siren) or critical (7.0 or more, continuous siren, SMS broadcast and one more critical hour). After the loop it prints the peak, average and critical hours." width="1200" height="1745">
+</div>
+<figcaption>Flowchart for the Bicol River Telemetered Flood Alert and Siren Escalation. <a href="assets/images/ct-flood-alert-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I designed a flood alert loop that reads 12 hourly water levels, tracks the total and the peak, classifies each reading into four alert levels, and counts the critical hours. I traced six sample readings through it.</p>
+<p><strong>What I learned:</strong> The running total keeps track of all recorded water levels throughout the 12-hour loop, while the peak variable stores the highest water level recorded. These variables allow the program to calculate the average and identify the maximum water level after the loop finishes.</p>
+</article>
+
+</div>
+<div class="gif-slot"><img src="assets/images/tf2-soldier.gif" alt="" width="125" height="120"></div>
+</section>
+
+<section id="systems-cli" aria-labelledby="systems-cli-h">
+<h2 id="systems-cli-h">Systems and CLI</h2>
+<div class="cards">
+
+<article class="card card-wide">
+<h3>Video Game Collection Manager</h3>
+<p class="artifact-meta">Self Study · Python command-line program · Skills: CSV file handling, functions, menu loops, activity logging</p>
+<figure>
+<img src="assets/images/sc-video-game-menu.webp" alt="Terminal window showing the Video Game Collection menu: 1 Add Game, 2 View Collection, 3 Search Game, 4 Remove Game, 5 Exit, and an Enter your choice prompt." width="1110" height="618">
+<figcaption>The main menu of the Video Game Collection Manager running in the terminal.</figcaption>
+</figure>
+<figure>
+<pre tabindex="0"><code>def log_activity(message):
     """Add a timestamped entry to the activity log."""
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     with open(LOG_FILE, "a", encoding="utf-8") as file:
@@ -99,7 +175,11 @@ def save_games(games):
         writer = csv.DictWriter(file, fieldnames=FIELDS)
         writer.writeheader()
         writer.writerows(games)
-</code></pre><figcaption>Excerpt from main.py: the activity log and the load and save functions for the CSV file.</figcaption></figure><figure><pre tabindex="0" aria-label="Sample contents of games.csv and activity_log.txt"><code>games.csv
+</code></pre>
+<figcaption>Excerpt from main.py: the activity log and the load and save functions for the CSV file.</figcaption>
+</figure>
+<figure>
+<pre tabindex="0"><code>games.csv
 title,platform,genre,year
 Team Fortress 2,PC,First Person Shooter,2007
 Minecraft,PC,Sandbox,2009
@@ -108,8 +188,66 @@ Borderlands 2,PC,Looter Shooter,2012
 activity_log.txt
 [2026-12-09 20:57:25] Program started
 [2026-12-09 20:58:14] Added game: Team Fortress 2
-[2026-12-09 20:58:48] Added game: Minecraft</code></pre><figcaption>What the program saves: the game collection in games.csv and a timestamped record in activity_log.txt.</figcaption></figure><p><strong>What I did:</strong> I wrote a Python menu program that adds, views, searches and removes games in a collection, saves them to games.csv, and writes a timestamped entry to activity_log.txt when it starts and when something changes. Rewrite this in your own words.</p><p><strong>What I learned:</strong> The CSV functions allow game data to be loaded and saved persistently, while the activity log records actions with timestamps. This makes the program more organized, reliable, and easier to track between sessions.</p></article><article class="card card-wide"><h3>Computer Laboratory Equipment Borrowing Log</h3><p class="artifact-meta">CCS102 Final Project· Python command-line program with design document and test plan · Skills: CSV file handling, functions, input validation, activity logging, testing</p><figure><img src="assets/images/sc-lab-borrower-menu.webp" alt="Terminal window showing the Lab Borrower program: a large title banner and a numbered menu from 1 Add equipment to 8 Equipment report, with 0 Save and exit and a Choose prompt." width="915" height="391"><figcaption>The main menu of the Lab Borrower program running in the terminal. <a href="https://www.youtube.com/watch?v=t8Wesz9uPhQ" target="_blank" rel="noopener noreferrer">Watch the video demonstration</a>.</figcaption></figure><figure><div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image"><img src="assets/images/sc-lab-borrower-flowchart.webp" alt="Flowchart of the Lab Borrower program. It loads data from records.csv, checks that the file is found and valid, logs the start, and shows the menu. Choice 0 saves the data, logs the exit and ends. A valid menu choice runs that feature and logs it. If the data changed, it is saved. Then the program waits for the user to go back and returns to the menu. An invalid choice prints a message and shows the menu again." width="1000" height="1612"></div><figcaption>Flowchart of the program loop. <a href="assets/images/sc-lab-borrower-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption></figure><p><strong>What I did:</strong> I built a Python program for a computer laboratory that adds, searches, borrows, returns, updates and deletes equipment records, saves them to a CSV file, and logs every action. It rejects invalid input. Rewrite this in your own words.</p><p><strong>What I learned:</strong> From my dev log: check an item's status before borrowing it, ask for confirmation before deleting, and always handle empty lists so max() and averages do not crash. </p></article></div><div class="gif-slot"><img src="assets/images/team-fortress-2-dance.gif" alt="" width="140" height="121"></div></section>
-<section id="networking-security" aria-labelledby="networking-security-h"><h2 id="networking-security-h">Networking and Security</h2><div class="cards"><article class="card card-wide"><h3>Self-Hosted Minecraft Server over a VPN</h3><p class="artifact-meta">Passion Project · Network setup (screenshots) · Skills: hosting a server, VPN networking with Radmin VPN, reading server logs</p><figure><img src="assets/images/ns-radmin-network.webp" alt="Radmin VPN window showing the host computer online and a virtual network with several members listed. Names and IP addresses are blurred for privacy." width="552" height="483"><figcaption>Radmin VPN network that lets players outside my own network connect. Names and addresses are blurred for privacy.</figcaption></figure><figure><img src="assets/images/ns-server-terminal.webp" alt="Command prompt showing the Minecraft server log starting up: preparing the world, enabling plugins such as Geyser and ViaVersion, and finishing with Done and a help prompt." width="1200" height="616"><figcaption>The server console after startup, with its plugins enabled.</figcaption></figure><figure><img src="assets/images/ns-minecraft-ingame.webp" alt="Minecraft 1.20.1 multiplayer window connected to a third-party server, with a player standing near a lake, pumpkins and trees." width="858" height="597"><figcaption>The result: connected to the server from the game.</figcaption></figure><p><strong>What I did:</strong>  I set up a self-hosted Minecraft server and used Radmin VPN so other players outside my network could connect.</p><p><strong>What I learned:</strong> Normally my ISP wouldn't let me port forward my network to the internet so I instead use Radmin VPN to make a Private network so my friends with radmin in their devices setup, we could connect together.</p></article><article class="card card-wide"><h3>Password Strength Checker</h3><p class="artifact-meta"> Self Learning Project · Python command-line program · Skills: password security basics, checking input, saving records to a CSV file without storing the password</p><figure><img src="assets/images/ns-password-checker-menu.webp" alt="Terminal window showing a large ASCII-art title reading Password Strength Checker, then the menu: 1 Check Password, 2 View Records, 3 Exit, and an Enter choice prompt." width="1200" height="414"><figcaption>The main menu of the Password Strength Checker running in the terminal.</figcaption></figure><figure><pre tabindex="0" aria-label="Python code that rates a password as Weak, Moderate or Strong"><code>def check_password(password):
+[2026-12-09 20:58:48] Added game: Minecraft</code></pre>
+<figcaption>What the program saves: the game collection in games.csv and a timestamped record in activity_log.txt.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I wrote a Python menu program that adds, views, searches and removes games in a collection, saves them to games.csv, and writes a timestamped entry to activity_log.txt when it starts and when something changes. Rewrite this in your own words.</p>
+<p><strong>What I learned:</strong> The CSV functions allow game data to be loaded and saved persistently, while the activity log records actions with timestamps. This makes the program more organized, reliable, and easier to track between sessions.</p>
+</article>
+
+<article class="card card-wide">
+<h3>Computer Laboratory Equipment Borrowing Log</h3>
+<p class="artifact-meta">CCS102 Final Project· Python command-line program with design document and test plan · Skills: CSV file handling, functions, input validation, activity logging, testing</p>
+<figure>
+<img src="assets/images/sc-lab-borrower-menu.webp" alt="Terminal window showing the Lab Borrower program: a large title banner and a numbered menu from 1 Add equipment to 8 Equipment report, with 0 Save and exit and a Choose prompt." width="915" height="391">
+<figcaption>The main menu of the Lab Borrower program running in the terminal. <a href="https://www.youtube.com/watch?v=t8Wesz9uPhQ" target="_blank" rel="noopener noreferrer">Watch the video demonstration</a>.</figcaption>
+</figure>
+<figure>
+<div class="flow-box" role="region" tabindex="0" aria-label="Scrollable flowchart image">
+<img src="assets/images/sc-lab-borrower-flowchart.webp" alt="Flowchart of the Lab Borrower program. It loads data from records.csv, checks that the file is found and valid, logs the start, and shows the menu. Choice 0 saves the data, logs the exit and ends. A valid menu choice runs that feature and logs it. If the data changed, it is saved. Then the program waits for the user to go back and returns to the menu. An invalid choice prints a message and shows the menu again." width="1000" height="1612">
+</div>
+<figcaption>Flowchart of the program loop. <a href="assets/images/sc-lab-borrower-flowchart.webp" target="_blank" rel="noopener noreferrer">Open the full-size image</a>.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I built a Python program for a computer laboratory that adds, searches, borrows, returns, updates and deletes equipment records, saves them to a CSV file, and logs every action. It rejects invalid input. Rewrite this in your own words.</p>
+<p><strong>What I learned:</strong> From my dev log: check an item's status before borrowing it, ask for confirmation before deleting, and always handle empty lists so max() and averages do not crash.</p>
+</article>
+
+</div>
+<div class="gif-slot"><img src="assets/images/team-fortress-2-dance.gif" alt="" width="140" height="121"></div>
+</section>
+
+<section id="networking-security" aria-labelledby="networking-security-h">
+<h2 id="networking-security-h">Networking and Security</h2>
+<div class="cards">
+
+<article class="card card-wide">
+<h3>Self-Hosted Minecraft Server over a VPN</h3>
+<p class="artifact-meta">Passion Project · Network setup (screenshots) · Skills: hosting a server, VPN networking with Radmin VPN, reading server logs</p>
+<figure>
+<img src="assets/images/ns-radmin-network.webp" alt="Radmin VPN window showing the host computer online and a virtual network with several members listed. Names and IP addresses are blurred for privacy." width="552" height="483">
+<figcaption>Radmin VPN network that lets players outside my own network connect. Names and addresses are blurred for privacy.</figcaption>
+</figure>
+<figure>
+<img src="assets/images/ns-server-terminal.webp" alt="Command prompt showing the Minecraft server log starting up: preparing the world, enabling plugins such as Geyser and ViaVersion, and finishing with Done and a help prompt." width="1200" height="616">
+<figcaption>The server console after startup, with its plugins enabled.</figcaption>
+</figure>
+<figure>
+<img src="assets/images/ns-minecraft-ingame.webp" alt="Minecraft 1.20.1 multiplayer window connected to a third-party server, with a player standing near a lake, pumpkins and trees." width="858" height="597">
+<figcaption>The result: connected to the server from the game.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I set up a self-hosted Minecraft server and used Radmin VPN so other players outside my network could connect.</p>
+<p><strong>What I learned:</strong> Normally my ISP wouldn't let me port forward my network to the internet so I instead use Radmin VPN to make a Private network so my friends with radmin in their devices setup, we could connect together.</p>
+</article>
+
+<article class="card card-wide">
+<h3>Password Strength Checker</h3>
+<p class="artifact-meta">Self Learning Project · Python command-line program · Skills: password security basics, checking input, saving records to a CSV file without storing the password</p>
+<figure>
+<img src="assets/images/ns-password-checker-menu.webp" alt="Terminal window showing a large ASCII-art title reading Password Strength Checker, then the menu: 1 Check Password, 2 View Records, 3 Exit, and an Enter choice prompt." width="1200" height="414">
+<figcaption>The main menu of the Password Strength Checker running in the terminal.</figcaption>
+</figure>
+<figure>
+<pre tabindex="0"><code>def check_password(password):
     """Evaluate password length and character variety."""
     uppercase = any(char.isupper() for char in password)
     lowercase = any(char.islower() for char in password)
@@ -125,10 +263,25 @@ activity_log.txt
     else:
         strength = "Weak"
 
-    return strength, uppercase, lowercase, numbers, special</code></pre><figcaption>Excerpt from main.py: the rules that rate a password by its length and its mix of character types.</figcaption></figure><figure><pre tabindex="0" aria-label="Sample contents of password_records.csv"><code>Date,Password Length,Uppercase,Lowercase,Numbers,Special Characters,Strength
-2026-12-10 19:05:45,7,False,True,False,False,Weak</code></pre><figcaption>What the program saves in password_records.csv: the date, the length and the character checks, and the rating. It never saves the password itself.</figcaption></figure><p><strong>What I did:</strong> I wrote a Python menu program that checks a password's length and its mix of uppercase letters, lowercase letters, numbers and special characters, then rates it Weak, Moderate or Strong. It saves only those checks to password_records.csv, never the password.</p><p><strong>What I learned:</strong> I learned basic cybersecurity principles by building a practical security tool.</span></p></article></div><div class="gif-slot"><img src="assets/images/scout-tf2-scout.gif" alt="" width="200" height="200"></div></section>
+    return strength, uppercase, lowercase, numbers, special</code></pre>
+<figcaption>Excerpt from main.py: the rules that rate a password by its length and its mix of character types.</figcaption>
+</figure>
+<figure>
+<pre tabindex="0"><code>Date,Password Length,Uppercase,Lowercase,Numbers,Special Characters,Strength
+2026-12-10 19:05:45,7,False,True,False,False,Weak</code></pre>
+<figcaption>What the program saves in password_records.csv: the date, the length and the character checks, and the rating. It never saves the password itself.</figcaption>
+</figure>
+<p><strong>What I did:</strong> I wrote a Python menu program that checks a password's length and its mix of uppercase letters, lowercase letters, numbers and special characters, then rates it Weak, Moderate or Strong. It saves only those checks to password_records.csv, never the password.</p>
+<p><strong>What I learned:</strong> I learned basic cybersecurity principles by building a practical security tool.</p>
+</article>
+
+</div>
+<div class="gif-slot"><img src="assets/images/scout-tf2-scout.gif" alt="" width="200" height="200"></div>
+</section>
+
 </main>
 </div>
+
 <footer class="bar">
 <div class="bar-row">
 <button class="btn" id="joke-btn" type="button">Good joke button</button>
@@ -142,5 +295,6 @@ activity_log.txt
 <p class="copy">© 2026 Paul Gabriel II R. Adan. Built with HTML and CSS.</p>
 <p class="copy">Music by: Polyphia (Near Death).</p>
 </footer>
+
 </body>
 </html>

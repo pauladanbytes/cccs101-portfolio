@@ -315,4 +315,33 @@ initPageWidgets();
   window.addEventListener("popstate", function () {
     navigateTo(location.href, false);
   });
+  const clock = document.getElementById("clock-time");
+
+function updateClock() {
+  const now = new Date();
+
+  const time = new Intl.DateTimeFormat("en-PH", {
+    timeZone: "Asia/Manila",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: true
+  }).format(now);
+
+  const datetime = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Manila",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23"
+  }).format(now);
+
+  clock.textContent = time;
+  clock.setAttribute("datetime", datetime);
+}
+
+if (clock) {
+  updateClock();
+  setInterval(updateClock, 1000);
+}
 })();
