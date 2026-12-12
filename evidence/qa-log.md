@@ -35,6 +35,11 @@ Add one row for every failed check. Each bug must have its own fix commit and a 
 ## Testing Notes
 
 - Browser 1: Google Chrome	143.0.7499.193
-- Browser 2: Mozilla Firefox	162.0
+- Browser 2: Mozilla Firefox 162.0
 - Device toolbar / viewport testing performed: [Date and notes]
-- Keyboard-only testing performed: [Date and notes]
+- Keyboard-only testing performed: - 
+    12/9/26
+   Tab – Move to the next link or button.
+- 12/9/26 Shift + Tab – Move to the previous element.
+-12/9/26  Enter – Activate a link or button.
+- 12/9/26 Space – Activate buttons or checkboxes when appropriate.
