@@ -28,9 +28,8 @@
 
 | Bug ID | Page and width | What happened | Cause | Fix | Fix commit | Retest result |
 |---|---|---|---|---|---|---|
-| [B01] | [index / 768] | "Gaby" button not showing on small devices | Button was hidden below the 760px breakpoint | 	Enabled wrapping and displayed the button on small screens | [fix: commit message] | PASS |
+| [B01] | [index / 768] | "Gaby" button not showing on small devices | Button was hidden below the 760px breakpoint | 	Enabled wrapping and displayed the button on small screens |feat - fixed button bug on small devices| PASS |
 
-Add one row for every failed check. Each bug must have its own fix commit and a recorded retest. If no bugs are found after testing, state that honestly and explain what was tested.
 
 ## Testing Notes
 
