@@ -1,6 +1,6 @@
 # Feedback Log
 
-**Student:** Paul Gabriel II R. Adan
+**Student:** Paul Gabriel II Adan
 **Section:** BSCS-1B
 | # | Feedback | From | Decision (Accept / Adapt / Decline) | What I Changed (or Why I Declined) | Commit |
 |---:|---|---|---|---|---|
