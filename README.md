@@ -12,3 +12,8 @@
 - domains.html: Computing in two fields, one emerging technology, and a local technology need
 - reflections.html: Ethics, digital citizenship, and growth reflections
 - contact.html: Accessible contact form and links
+
+## Credits
+- TF2 GIFs: elmopz on Tenor (https://tenor.com/users/elmopz)
+- GABY background image: Know Your Meme (via Pinterest)
+- Music: Polyphia (Near Death)
