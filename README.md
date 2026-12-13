@@ -4,6 +4,7 @@
 **Section:** BSCS 1B
 **GitHub repository:** https://github.com/pauladanbytes/cccs101-portfolio
 **Live site:** https://pauladanbytes.github.io/cccs101-portfolio/
+**Youtube Video:** https://www.youtube.com/watch?v=WZ1GFYGULek
 
 ## Pages
 - index.html: Home page with featured learning areas

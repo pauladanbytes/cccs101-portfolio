@@ -1,5 +1,4 @@
-// Small helpers for the home page widgets. Every function checks that its element exists first,
-// so the same file can be loaded on all six pages without errors.
+
 
 // 1. Clock: shows Philippine time (Asia/Manila) and turns the three SVG hands.
 let clockInterval = null;
@@ -24,7 +23,6 @@ function initClock() {
 }
 
 // 2. "Gimme a New Gif" button: swaps the left GIF each click.
-// EDIT THIS LIST: put your own GIF files in assets/images/ and add their paths here.
 const gifs = ["assets/images/engineer-tf2.gif","assets/images/left-gif.gif", "assets/images/tf22.gif", "assets/images/demoman-tf2.gif", 
   "assets/images/heavy-time-to-dance-conga-tf2.gif", "assets/images/sandvich-sandwich.gif", "assets/images/scout-tf2-scout.gif", "assets/images/team-fortress-2-dance.gif",
 "assets/images/tf2-bread.gif", "assets/images/tf2-sniper-tf2.gif", "assets/images/tf2-soldier.gif","assets/images/tf2-spy.gif" ];
@@ -42,7 +40,6 @@ function initGifButton() {
 }
 
 // 3. "Good joke button": shows the next joke in the footer each click.
-// EDIT THIS LIST: replace with your own jokes.
 const jokes = [
   "Why do programmers prefer dark mode? Because light attracts bugs.",
   "There are 10 kinds of people: those who understand binary and those who don't.",
@@ -62,9 +59,6 @@ function initJokeButton() {
 }
 
 // 4. Dark mode. The site ALWAYS opens in light mode. Pressing "Dark mode" fades to dark for 0.5 seconds.
-// Dark mode is carried to the other pages by adding ?theme=dark to the page links, so it works
-// on GitHub Pages and also when you open the files straight from your computer.
-// The colours for both modes are the variables at the top of css/style.css.
 const root = document.documentElement;
 function saveSetting(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* storage blocked: ignore */ } }
 const themeButton = document.getElementById("theme-btn");
@@ -96,13 +90,7 @@ if (themeButton) {
   });
 }
 
-// 5. "GABY" on the home page: click to fade the photo background in or out, turn text bright red,
-// enable the custom cursor set, AND play or pause the music.
-// The music only ever starts from this button; nothing else on the site plays audio.
-// It is NOT remembered: every time the site opens or reloads, the background and music are off.
-// The photo is assets/images/log/gaby-background.jpg (rule is at the bottom of css/style.css).
-// The song is AUDIO_FILE below. The audio object lives here (outside the page widgets), so if you
-// start the music and then move to another section, it keeps playing without restarting.
+// 5. "GABY" 
 const AUDIO_FILE = "assets/audio/polyphia-neardeath.mp3";
 let gabyAudio = null;
 function setGabyLoading(loading) {
@@ -143,9 +131,6 @@ function initGabyButton() {
 }
 
 // 6. (Removed) The old Sound button and "any click starts the music" code are gone on purpose.
-
-// 7. Full-screen image viewer. Every artifact image and flowchart gets a "Full screen" button, and clicking the image does the same.
-// Esc, the Close button, or a click outside the image closes it. "Actual size" shows the image at 100% so you can scroll and read small text.
 let lbBox, lbBigImage, lbCaption, lbOpener;
 function buildLightbox() {
   if (lbBox) { return; }
